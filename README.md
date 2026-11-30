@@ -1,5 +1,11 @@
 # 📡 Vaga Radar AI Brasil
 
+## Demonstração animada
+
+![Demonstração animada](docs/assets/vaga-radar-fluxo-demo.gif)
+
+Três anúncios fictícios passam pelos filtros e pela remoção de duplicatas. A vaga remota que sobra recebe uma pontuação com base no perfil fictício. O exemplo foi executado localmente com as regras do projeto, sem consultar portais de vagas.
+
 ## Portfolio overview
 
 A specialized MIT-licensed fork for discovering remote data and AI opportunities relevant to Brazil. It turns permitted public sources into a configurable, local-first workflow with filtering, de-duplication, history and optional delivery channels.
